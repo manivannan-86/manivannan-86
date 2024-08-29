@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @manivannan-86
 - 👀 I’m interested in develop web application using python
-- 🌱 I’m currently learning new python libraries 
-- 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
 <!---
